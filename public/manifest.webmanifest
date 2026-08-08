@@ -1,0 +1,12 @@
+{
+  "name": "RouteMind Adaptive Route Control",
+  "short_name": "RouteMind",
+  "description": "Constraint-aware delivery planning and disruption management.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2f0e9",
+  "theme_color": "#1c211d",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

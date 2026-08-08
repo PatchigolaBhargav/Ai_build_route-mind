@@ -1,0 +1,17 @@
+{
+  "RouteID_RouteMindDemo": {
+    "station_code": "DDEMO",
+    "date_YYYY_MM_DD": "2018-08-07",
+    "departure_time_utc": "08:00:00",
+    "executor_capacity_cm3": 4200000,
+    "route_score": "High",
+    "stops": {
+      "AA": { "lat": 12.9784, "lng": 77.5721, "type": "Station", "zone_id": null },
+      "AB": { "lat": 13.0035, "lng": 77.5644, "type": "Dropoff", "zone_id": "N-01" },
+      "AC": { "lat": 13.0250, "lng": 77.5340, "type": "Dropoff", "zone_id": "N-02" },
+      "AD": { "lat": 12.9719, "lng": 77.6412, "type": "Dropoff", "zone_id": "E-01" },
+      "AE": { "lat": 12.9352, "lng": 77.6245, "type": "Dropoff", "zone_id": "S-01" },
+      "AF": { "lat": 12.9719, "lng": 77.5299, "type": "Dropoff", "zone_id": "W-01" }
+    }
+  }
+}

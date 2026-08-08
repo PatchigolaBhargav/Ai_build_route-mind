@@ -1,0 +1,19 @@
+{
+  "RouteID_RouteMindDemo": {
+    "AB": {
+      "PackageID_AB1": { "scan_status": "DELIVERED", "time_window": { "start_time_utc": "2018-08-07 08:30:00", "end_time_utc": "2018-08-07 11:30:00" }, "planned_service_time_seconds": 300, "dimensions": { "depth_cm": 30, "height_cm": 20, "width_cm": 25 } }
+    },
+    "AC": {
+      "PackageID_AC1": { "scan_status": "DELIVERED", "time_window": { "start_time_utc": "2018-08-07 09:00:00", "end_time_utc": "2018-08-07 12:00:00" }, "planned_service_time_seconds": 420, "dimensions": { "depth_cm": 40, "height_cm": 25, "width_cm": 30 } }
+    },
+    "AD": {
+      "PackageID_AD1": { "scan_status": "DELIVERED", "time_window": { "start_time_utc": "2018-08-07 09:00:00", "end_time_utc": "2018-08-07 12:30:00" }, "planned_service_time_seconds": 360, "dimensions": { "depth_cm": 35, "height_cm": 20, "width_cm": 25 } }
+    },
+    "AE": {
+      "PackageID_AE1": { "scan_status": "DELIVERED", "time_window": { "start_time_utc": "2018-08-07 10:00:00", "end_time_utc": "2018-08-07 14:00:00" }, "planned_service_time_seconds": 300, "dimensions": { "depth_cm": 25, "height_cm": 20, "width_cm": 20 } }
+    },
+    "AF": {
+      "PackageID_AF1": { "scan_status": "DELIVERED", "time_window": { "start_time_utc": "2018-08-07 08:30:00", "end_time_utc": "2018-08-07 13:00:00" }, "planned_service_time_seconds": 300, "dimensions": { "depth_cm": 30, "height_cm": 30, "width_cm": 30 } }
+    }
+  }
+}

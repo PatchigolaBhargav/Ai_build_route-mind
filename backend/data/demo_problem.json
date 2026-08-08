@@ -1,0 +1,19 @@
+{
+  "hub": { "id": "BLR-H01", "name": "Majestic Hub", "lat": 12.9784, "lng": 77.5721 },
+  "stops": [
+    { "id": "S01", "name": "Malleshwaram", "lat": 13.0035, "lng": 77.5644, "demand_kg": 8, "cod_amount": 4200, "service_minutes": 8, "window_start": 525, "window_end": 690, "zone": "North" },
+    { "id": "S02", "name": "Yeshwanthpur", "lat": 13.025, "lng": 77.534, "demand_kg": 15, "cod_amount": 7600, "service_minutes": 10, "window_start": 540, "window_end": 720, "zone": "North" },
+    { "id": "S03", "name": "Indiranagar", "lat": 12.9719, "lng": 77.6412, "demand_kg": 11, "cod_amount": 5900, "service_minutes": 9, "window_start": 540, "window_end": 675, "zone": "East" },
+    { "id": "S04", "name": "Koramangala", "lat": 12.9352, "lng": 77.6245, "demand_kg": 10, "cod_amount": 4800, "service_minutes": 10, "window_start": 510, "window_end": 700, "zone": "South" },
+    { "id": "S05", "name": "Vijayanagar", "lat": 12.9719, "lng": 77.5299, "demand_kg": 12, "cod_amount": 5200, "service_minutes": 9, "window_start": 540, "window_end": 720, "zone": "West" },
+    { "id": "S06", "name": "MG Road", "lat": 12.9756, "lng": 77.6063, "demand_kg": 7, "cod_amount": 2800, "service_minutes": 8, "window_start": 605, "window_end": 735, "zone": "CBD", "allowed_vehicle_types": ["bike", "ev"] }
+  ],
+  "vehicles": [
+    { "id": "KA-01-BK-2048", "label": "Partner 01 · Bike", "type": "bike", "capacity_kg": 35, "cod_limit": 26000, "shift_start": 480, "shift_end": 960, "color": "#f36b3d" },
+    { "id": "KA-02-EV-1184", "label": "Partner 02 · EV van", "type": "ev", "capacity_kg": 55, "cod_limit": 44000, "shift_start": 480, "shift_end": 960, "color": "#137f73" },
+    { "id": "KA-03-VN-7712", "label": "Partner 03 · Van", "type": "van", "capacity_kg": 75, "cod_limit": 62000, "shift_start": 480, "shift_end": 960, "color": "#5167b8" }
+  ],
+  "matrix_provider": "haversine",
+  "time_limit_seconds": 3,
+  "scenario": "base"
+}

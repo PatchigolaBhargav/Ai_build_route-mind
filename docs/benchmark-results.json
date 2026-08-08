@@ -1,0 +1,11 @@
+{
+  "dataset": "Bengaluru six-stop validation fixture",
+  "baseline": "naive round-robin",
+  "baseline_distance_km": 52.575,
+  "ortools_distance_km": 36.958,
+  "distance_improvement_percent": 29.7,
+  "served_stops": 6,
+  "violations": 0,
+  "solve_time_ms": 3024,
+  "matrix_source": "haversine-fallback"
+}

@@ -1,0 +1,31 @@
+services:
+  optimizer:
+    build: ./backend
+    environment:
+      ROUTEMIND_API_KEY: ${ROUTEMIND_API_KEY:-routemind-dev-key}
+      ROUTEMIND_DATABASE_PATH: /app/data/routemind.db
+      ROUTEMIND_MATRIX_PROVIDER: ${ROUTEMIND_MATRIX_PROVIDER:-haversine}
+      ROUTEMIND_OSRM_BASE_URL: ${ROUTEMIND_OSRM_BASE_URL:-https://router.project-osrm.org}
+      ROUTEMIND_CORS_ORIGINS: http://localhost:3000
+    ports:
+      - "8000:8000"
+    volumes:
+      - routemind-data:/app/data
+
+  dashboard:
+    image: node:22-bookworm-slim
+    working_dir: /app
+    command: npm run dev -- --host 0.0.0.0
+    environment:
+      NEXT_PUBLIC_ROUTEMIND_API_URL: http://localhost:8000
+    ports:
+      - "3000:3000"
+    volumes:
+      - .:/app
+      - dashboard-node-modules:/app/node_modules
+    depends_on:
+      - optimizer
+
+volumes:
+  routemind-data:
+  dashboard-node-modules:
